@@ -1,0 +1,5 @@
+admin_password admin123
+manager_password 1234
+speed_kmh 30
+stop_wait_min 1
+sim_min_per_sec 1
